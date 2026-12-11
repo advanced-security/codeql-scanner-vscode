@@ -306,5 +306,10 @@
         "@types/js-yaml": "^4.0.9",
         "axios": "^1.19.0",
         "js-yaml": "^5.2.3"
+    },
+    "overrides": {
+        "vscode-test": {
+            "unzipper": "0.12.4"
+        }
     }
 }
